@@ -1,0 +1,6 @@
+{
+  "name": "anime-ik",
+  "scripts": {
+    "start": "node AnimeIka.js"
+  }
+}
